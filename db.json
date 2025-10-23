@@ -118,9 +118,9 @@
       "size": "5.5",
       "style": "sneakers",
       "size_type": "tiny",
-      "image": "https://imgs.search.brave.com/7ysbI_94PwK5tVnCI7GZd-EGpLbnqckupYg_BPxsl1c/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly81dGhh/dmUtaW1nLWNkbi5i/ZXlvbmRzdHlsZS51/cy9wZi8wMjU1ZDJj/ZS01ZThjLTNiZTYt/YTE1Ni0zZmIzMzhl/YjgwMzYuanBnP3gt/b3NzLXByb2Nlc3M9/c3R5bGUvczE"
+      "image": "https://szopex.blob.core.windows.net/shops/media/f1000/2023/nike/221735/nike-dunk-low-retro-bttys-dv0833-600-6540deb9b1217.jpg"
     },
-     {
+    {
       "id": "P1",
       "name": "Puma Suede Classic XXI",
       "brand": "Puma",
@@ -138,7 +138,7 @@
       "size": "4.5",
       "style": "running_sneakers",
       "size_type": "tiny",
-      "image": "https://imgs.search.brave.com/IiOKimsOmd8qvKnRRiVKnEKSEo3VSWciH7GSmxWmc4A/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMucnVubmVhLmNv/LnVrL2ltYWdlcy9w/cmljZXMvMjAyNTAy/L3J1bm5pbmctc2hv/ZXMtcHVtYS12ZWxv/Y2l0eS1uaXRyby0z/LXByby1kaXJlY3Qt/c3BvcnQtMTAwNzMy/OTI5NjMuanBn"
+      "image": "https://kickskenya.com/cdn/shop/files/PumaNitro3Kicks.png?v=1757517119"
     },
     {
       "id": "P3",
@@ -181,7 +181,7 @@
       "image": "https://imgs.search.brave.com/ssdXMZsUXdEGSbGjB0om5Wk2CJOYqEomtLu3zScemlM/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NTFYTDBtekZRLUwu/anBn"
     },
     {
-     "id": "NB1",
+      "id": "NB1",
       "name": "New Balance 990v6",
       "brand": "New Balance",
       "description": "An iconic running/lifestyle shoe known for its superior comfort, quality, and often available in wide and extra-wide sizes.",
@@ -239,6 +239,14 @@
       "style": "sneakers",
       "size_type": "tiny",
       "image": "https://imgs.search.brave.com/XgzXRo9FnofFioQfzltamb7plCZIicCF6V8-d4rLtRg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/cGljY2xpY2tpbWcu/Y29tL3Z6NEFBT1N3/QlExbFJudkwvTmV3/LUJhbGFuY2UtQWxs/LUNvYXN0LTIxMC1D/YXN1YWwtU25lYWtl/cnMtQU0yMTBQR0Iu/d2VicA"
+    },
+    {
+      "id": "c5ec",
+      "name": "Puma",
+      "style": "Running shoe",
+      "size_type": "plus",
+      "description": "Comfortable shoe",
+      "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/398846/01/sv01/fnd/EEA/fmt/png/Speedcat-OG-Sneakers-Unisex"
     }
   ]
 }
